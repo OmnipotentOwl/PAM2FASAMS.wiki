@@ -1,5 +1,5 @@
-
-## PAM2FASAMS
+_Download the latest binary version [here](https://github.com/OmnipotentOwl/PAM2FASAMS/releases/latest)_
+## Overview
 PAM2FASAMS is a file conversion utility for Florida PAM 155-2 to FASAMS System. Built on .Net 4.6.1 and targeted at Windows 10 this utility is designed for single user use and does not handle multiple simultaneous operations.
 
 ## How to use
